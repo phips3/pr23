@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Графічні об'єкти на веб-сторінці</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url("images/nature.jpg");
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        header {
+            text-align: center;
+            padding: 15px;
+            background: rgba(255,255,255,0.7);
+        }
+
+        header img {
+            width: 90px;
+            display: block;
+            margin: 0 auto 10px;
+        }
+
+        .overlay {
+            background: rgba(255,255,255,0.92);
+            max-width: 1000px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+
+        p {
+            text-align: justify;
+            line-height: 1.6;
+        }
+
+        img {
+            border: 2px solid #555;
+            margin: 15px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+        }
+
+        .shadow {
+            box-shadow: 4px 4px 8px rgba(0,0,0,0.3);
+        }
+
+        .left {
+            float: left;
+            width: 200px;
+            margin-right: 15px;
+        }
+
+        .right {
+            float: right;
+            width: 200px;
+            margin-left: 15px;
+        }
+
+        .clear {
+            clear: both;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .gallery-item {
+            width: 200px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+        }
+
+        .caption {
+            font-style: italic;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Графічні об'єкти на веб-сторінці</h1>
+</header>
+
+<div class="overlay">
+
+    <h2>Мета роботи</h2>
+    <p>
+        Навчитися додавати зображення на веб-сторінку та використовувати CSS для їх стилізації.
+    </p>
+
+    <h2>Основне зображення</h2>
+    <img src="images/nature.jpg" width="300" alt="Nature" class="shadow">
+
+    <p>
+        JPEG використовується для фотографій через хороше стиснення та якість.
+    </p>
+
+    <h2>Обтікання текстом</h2>
+
+    <img src="images/cat.png" class="left" alt="Cat">
+
+    <p>
+        Це приклад обтікання тексту зліва. Зображення можна розташовувати поруч із текстом
+        для покращення вигляду сторінки.
+    </p>
+
+    <img src="images/icon.gif" class="right" alt="Icon">
+
+    <p>
+        Також можна використовувати обтікання справа за допомогою CSS float.
+    </p>
+
+    <div class="clear"></div>
+
+    <h2>Моя фотогалерея</h2>
+
+    <div class="gallery">
+
+        <div class="gallery-item">
+            <img src="images/nature.jpg" alt="">
+            <p class="caption">Краєвид</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/cat.png" alt="">
+            <p class="caption">Тварина</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/icon.gif" alt="">
+            <p class="caption">Анімація</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/logo.svg" alt="">
+            <p class="caption">Логотип</p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
